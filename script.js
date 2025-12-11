@@ -88,6 +88,7 @@ function renderNavigation() {
       currentIndex = idx;
       renderNavigation();
       renderQuestion(currentIndex);
+      button.blur();
     });
     li.appendChild(button);
     questionList.appendChild(li);

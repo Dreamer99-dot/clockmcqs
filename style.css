@@ -85,16 +85,13 @@ h1 {
 }
 
 .layout {
-  display: grid;
-  grid-template-columns: 220px 1fr;
-  gap: clamp(12px, 2vw, 24px);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(12px, 2vw, 20px);
   padding: 0 clamp(16px, 3vw, 40px) 40px;
 }
 
 .question-nav {
-  position: sticky;
-  top: 12px;
-  align-self: start;
   padding: 16px;
   border-radius: 12px;
   background: var(--surface);
@@ -240,16 +237,6 @@ h1 {
   background: rgba(220, 38, 38, 0.1);
   border-color: rgba(220, 38, 38, 0.5);
   color: #991b1b;
-}
-
-@media (max-width: 900px) {
-  .layout {
-    grid-template-columns: 1fr;
-  }
-
-  .question-nav {
-    position: static;
-  }
 }
 
 @media (max-width: 640px) {
