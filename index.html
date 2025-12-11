@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clock Time MCQ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="page-header">
+    <div class="header-main">
+      <p class="eyebrow">Clock Reading Practice</p>
+      <h1>What time is it?</h1>
+      <p class="lede">One question at a time. Tap a navigation number to jump, or answer to move forward automatically.</p>
+    </div>
+    <div class="score" aria-live="polite">
+      <span class="score-label">Score</span>
+      <span id="scoreValue" class="score-value">0 / 0</span>
+    </div>
+  </header>
+
+  <main class="layout">
+    <nav class="question-nav" aria-label="Question navigation">
+      <h2>Questions</h2>
+      <ol id="questionList" class="question-list"></ol>
+    </nav>
+
+    <section id="questionRegion" class="question-region" aria-live="polite"></section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
